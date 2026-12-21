@@ -19,7 +19,7 @@
     </ul>
 
     <h2>My Education</h2>
-    <p><b><u>I am studying BSC.</u></b></p>
+    <p><b><u>I am studying BSC.</p></b></u>
 
     <h2>Contact number</h2>
     <p>Email: samantacolaco22.gmail.com</p>
