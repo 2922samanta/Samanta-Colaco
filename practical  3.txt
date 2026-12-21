@@ -15,7 +15,7 @@
     <ul>
         <li>Singing</li>
         <li>cooking</li>
-        <li>Listening to Music</li>
+        <li>playing</li>
     </ul>
 
     <h2>My Education</h2>
